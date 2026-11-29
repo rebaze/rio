@@ -1,0 +1,32 @@
+{
+  "tag": "v0.11.0",
+  "commit": "94ef778ba930ef8b87daf2e498f2ebf8e7270ff5",
+  "repo": "rebaze/rio",
+  "releaseURL": "https://github.com/rebaze/rio/releases/tag/v0.11.0",
+  "assetSHA256": {
+    "checksums.txt": "fa51c0b5ae20b707283a0dd1cf5433809d3b4eade38a008cd99a4588e95bbbfb",
+    "checksums.txt.sigstore.json": "9e3aeae6a641a631aa490e36431c2d3ac07ddcbbc0ac92536e05d4876d2f2945",
+    "rio-v0.11.0-source.cdx.json": "f65930a1c35544bd581268da07d1820f29cd335a55f0bdeabe5cda690bb85fd4",
+    "rio-v0.11.0.intoto.jsonl": "b2025696cc62c498816cf6941abe4ad2d677ae869670661778501471e7f55a13",
+    "rio_0.11.0_darwin_amd64.tar.gz": "855b71c6db2fe249cea77c77bdca70fd594e88345a7e148ae873d07770da064a",
+    "rio_0.11.0_darwin_arm64.tar.gz": "7fae7622ded377cc9a9168250e9d6c3257c53a1dc9fabe7598bb63689236e430",
+    "rio_0.11.0_linux_amd64.tar.gz": "185ba62134c54692d3c46a68864b26d73ccac05791847ba154072b93a1ee89b7",
+    "rio_0.11.0_linux_arm64.tar.gz": "79d8862ee651ca43a3fd56dfda1e578743c6bdc0feb72c33c9237d917863df60",
+    "rio_0.11.0_windows_amd64.zip": "cce9fb7ddba339b86c80c88ee1dacf81701da4d718a488d72a0823c87472293d",
+    "rio_0.11.0_windows_arm64.zip": "9c7296f28244061fa37f4783ee645eb515b25113fdc2f61a5997ba0fdaf4854b"
+  },
+  "notesSHA256": "60f7c582b9594ac8e93d0690d2c68ab361c37df86a7f7d2e03f51549508993de",
+  "notesSource": "authored",
+  "cosignVerified": true,
+  "attestedSourceCommitVerified": true,
+  "nativeExecution": {
+    "os": "windows",
+    "arch": "amd64",
+    "binarySHA256": "5579b9651639629d2062d1bfb91d83977c12ec795e9e3156f80520f444aff91b",
+    "version": "rio 0.11.0 (commit: 94ef778ba930ef8b87daf2e498f2ebf8e7270ff5, built: 2026-11-29T20:48:38Z)"
+  },
+  "gatekeeper": null,
+  "clientDemoPassed": true,
+  "legacyVersionOnly": false,
+  "otherArchitectures": "verified archives; not executed by this host"
+}

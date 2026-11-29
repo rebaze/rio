@@ -1,0 +1,50 @@
+{
+  "tag": "v0.11.0",
+  "commit": "94ef778ba930ef8b87daf2e498f2ebf8e7270ff5",
+  "repo": "rebaze/rio",
+  "scannedAt": "2026-11-29T20:57:19Z",
+  "scanner": [
+    "Go: go1.27.4",
+    "Scanner: govulncheck@v1.8.0",
+    "DB: https://vuln.go.dev",
+    "DB updated: 2026-11-24 15:56:00 +0000 UTC"
+  ],
+  "results": [
+    {
+      "archive": "rio_0.11.0_darwin_amd64.tar.gz",
+      "archiveSHA256": "855b71c6db2fe249cea77c77bdca70fd594e88345a7e148ae873d07770da064a",
+      "status": "clean",
+      "vulnerabilities": []
+    },
+    {
+      "archive": "rio_0.11.0_darwin_arm64.tar.gz",
+      "archiveSHA256": "7fae7622ded377cc9a9168250e9d6c3257c53a1dc9fabe7598bb63689236e430",
+      "status": "clean",
+      "vulnerabilities": []
+    },
+    {
+      "archive": "rio_0.11.0_linux_amd64.tar.gz",
+      "archiveSHA256": "185ba62134c54692d3c46a68864b26d73ccac05791847ba154072b93a1ee89b7",
+      "status": "clean",
+      "vulnerabilities": []
+    },
+    {
+      "archive": "rio_0.11.0_linux_arm64.tar.gz",
+      "archiveSHA256": "79d8862ee651ca43a3fd56dfda1e578743c6bdc0feb72c33c9237d917863df60",
+      "status": "clean",
+      "vulnerabilities": []
+    },
+    {
+      "archive": "rio_0.11.0_windows_amd64.zip",
+      "archiveSHA256": "cce9fb7ddba339b86c80c88ee1dacf81701da4d718a488d72a0823c87472293d",
+      "status": "clean",
+      "vulnerabilities": []
+    },
+    {
+      "archive": "rio_0.11.0_windows_arm64.zip",
+      "archiveSHA256": "9c7296f28244061fa37f4783ee645eb515b25113fdc2f61a5997ba0fdaf4854b",
+      "status": "clean",
+      "vulnerabilities": []
+    }
+  ]
+}
