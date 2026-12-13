@@ -1,0 +1,39 @@
+{
+  "tag": "v0.11.1",
+  "commit": "085458bf6d18da8dc8a3687f3ecb35e43f359fee",
+  "repo": "rebaze/rio",
+  "releaseURL": "https://github.com/rebaze/rio/releases/tag/v0.11.1",
+  "assetSHA256": {
+    "checksums.txt": "3941b903b7aec5c3be07fe6a083c4083c3ac6ff02e7281f7fae7ede3ab7088b9",
+    "checksums.txt.sigstore.json": "53ca617127b628adb22aaf444ad7227b0543ac8220e1890bd7808b60c0046806",
+    "rio-v0.11.1-source.cdx.json": "a3d94b788af8159c677b60af2094729acc03d7319d8d6435d59f4e2e1fee6703",
+    "rio-v0.11.1.intoto.jsonl": "7e6fbb110ccbd2d424a4ce303117ae24075c2a5fe81996e616226c1588e4ce5d",
+    "rio_0.11.1_darwin_amd64.tar.gz": "03346671c521caeeef12a109fcd0d03d306f726c8c7be00f8f3da6fd17d07ff5",
+    "rio_0.11.1_darwin_arm64.tar.gz": "c84a615717884bc60752a61aa2d53d6b0fc89f9c1c5905d1b09fe9d54c7ad784",
+    "rio_0.11.1_linux_amd64.tar.gz": "5f5d630f5d66f8782f38854522de934f2a8e6fe4161b862af0eef67061503e2b",
+    "rio_0.11.1_linux_arm64.tar.gz": "f2f3d6cf67b1833d3386de3e509c37716b5c817af85d2d0ad71327e1b24380a1",
+    "rio_0.11.1_windows_amd64.zip": "62fdddabd6bf99dd961402b8ba48cf05743d416a624491383dcee01ba330dff3",
+    "rio_0.11.1_windows_arm64.zip": "1280bea424dd2ba1a01055352cfb016bba61abe75b45c1213fe973f5e9893a80"
+  },
+  "notesSHA256": "60dd698b9d74b3670cbee23ab747aae5ec00386f89b11d33f3f11b72be83cfb1",
+  "notesSource": "authored",
+  "cosignVerified": true,
+  "attestedSourceCommitVerified": true,
+  "nativeExecution": {
+    "os": "darwin",
+    "arch": "arm64",
+    "binarySHA256": "60a96970b9cab13836d326d676ce3fcc078714687f173f895cc4d668cd320b71",
+    "version": "rio 0.11.1 (commit: 085458bf6d18da8dc8a3687f3ecb35e43f359fee, built: 2026-12-13T13:36:53Z)"
+  },
+  "gatekeeper": {
+    "quarantinedExecution": true,
+    "assessment": [
+      "/Users/runner/work/_temp/rio-published/native/rio: accepted",
+      "source=Notarized Developer ID",
+      "origin=Developer ID Application: rebaze GmbH (32Z95ATB2T)"
+    ]
+  },
+  "clientDemoPassed": true,
+  "legacyVersionOnly": false,
+  "otherArchitectures": "verified archives; not executed by this host"
+}
