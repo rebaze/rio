@@ -11,7 +11,8 @@ analysis were real. Each SBOM passed Rio's strict `bsi-tr-03183-2@2.1.0` profile
 an observation from that run, not a promise that the fixed canary will remain finding-free.
 
 [Inspect the local synthetic receiver result](example/verification.json) for the offline
-version. It verifies delivery and inventory only; it does not simulate vulnerability analysis.
+version. The demo now pairs Go 1.27.3 with Go 1.27.5. The local receiver verifies delivery
+and inventory only.
 The [input template](stdlib.cdx.json.in) is directly inspectable and contains no installed
 Go runtime or executable code.
 

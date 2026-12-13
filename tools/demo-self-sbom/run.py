@@ -129,7 +129,7 @@ def main():
             url = 'http://127.0.0.1:' + str(server.server_port)
             os.environ['DTRACK_API_KEY'] = Receiver.key
         cases = [canary(args, output, '1.27.3', 'vulnerable', url, server is not None),
-                 canary(args, output, '1.27.4', 'fixed', url, server is not None)]
+                 canary(args, output, '1.27.5', 'fixed', url, server is not None)]
         if args.check_findings:
             check_findings(args, cases, url)
         for case in cases:

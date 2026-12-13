@@ -75,3 +75,7 @@ reason = "spring-web 6.2.1 occurs only as component metadata in the captured syn
 [[IgnoredVulns]]
 id = "GHSA-7m2p-62gw-p8qq"
 reason = "spring-web 6.2.1 occurs only as component metadata in the captured synthetic README use-case output SBOM; it is not a rio runtime or development dependency. This directory-scoped exception preserves the demonstration and its recorded evidence without suppressing the advisory in real dependency manifests."
+
+[[IgnoredVulns]]
+id = "GHSA-549f-4rpc-3rw9"
+reason = "The synthetic payments output SBOM lists spring-web 6.2.1 as example data. Rio does not build or run Spring. This exception applies only in this fixture directory."

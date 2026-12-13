@@ -14,7 +14,7 @@
       }
     },
     {
-      "goVersion": "1.27.4",
+      "goVersion": "1.27.5",
       "label": "fixed",
       "inventory": "verified",
       "components": 1,
