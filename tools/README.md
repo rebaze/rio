@@ -556,7 +556,7 @@ Like the merge-policy tests, it runs offline and is included in CI's Python test
 ### Go compiler security patches
 
 `.go-version` selects the reviewed Go minor line (`1.27`), while both `go.mod` files declare the
-minimum patched compiler (`1.27.4`). Current-tree CI, CodeQL, installer tests, published-release
+minimum patched compiler (`1.27.5`). Current-tree CI, CodeQL, installer tests, published-release
 scanning and release builds use the selector with `check-latest: true`. This checks upstream for
 the latest patch even when the runner has an older compiler cached. Setting `check-latest` on
 an exact patch from `go.mod` would still select that exact patch. Patch updates are automatic;
@@ -1204,7 +1204,8 @@ The deployed Dependency-Track 5.2.1 receiver produced these results on 2026-11-1
 Inspect the [actual live verification summary](demo-self-sbom/live-verification.json) or the
 [local synthetic receiver summary](demo-self-sbom/example/verification.json). The live result
 exercises a real receiver and its analysis feeds; the SBOMs are canaries, not Rio's dependency
-inventory. The local result proves delivery and inventory read-back only. Both canaries passed
+inventory. The local demo now uses Go 1.27.5 for the fixed canary and verifies
+delivery and inventory only. Both canaries passed
 `bsi-tr-03183-2@2.1.0`. [Run the demo](demo-self-sbom/README.md) with installed Rio 0.10.x and
 Python 3.9+, without a Go toolchain:
 
